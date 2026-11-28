@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Your dibs · Dibs</title>
+    <link rel="stylesheet" href="page.css" />
+  </head>
+  <body>
+    <main class="page">
+      <h1>Your dibs</h1>
+      <p>The thinking you’ve called dibs on.</p>
+      <p class="quiet">Anything else you ask an AI goes straight through, untouched.</p>
+
+      <ul class="keep" id="keep" aria-label="Your dibs"></ul>
+      <p style="margin-top: var(--row)"><a class="link" href="welcome.html">Choose again from the suggestions</a></p>
+
+      <form class="add" id="add">
+        <label for="new" class="quiet" style="position:absolute;left:-9999px">Call dibs on something else</label>
+        <input id="new" type="text" maxlength="60" placeholder="Call dibs on something else, like lab report conclusions" autocomplete="off" />
+        <button class="solid" type="submit">Call dibs</button>
+      </form>
+
+      <h2>On your phone and in the apps</h2>
+      <p class="quiet">A browser extension can’t reach the ChatGPT or Claude apps. These instructions can.</p>
+      <p><button class="link" id="copy" type="button">Copy my dibs as instructions</button> <span class="quiet" id="copied" role="status"></span></p>
+      <p class="quiet">Paste them once into ChatGPT (Settings, Personalisation, Custom instructions) or Claude (Settings, Profile). Then the AI itself asks for your take first, everywhere.</p>
+
+      <h2>Today</h2>
+      <p id="today"></p>
+
+      <h2>How it behaves</h2>
+      <label class="check"><input type="checkbox" id="enabled" /> Stop me before I give away something I’ve called dibs on</label>
+      <label class="check"><input type="checkbox" id="toast" /> Show a slip when a chore is sent straight through</label>
+      <p class="quiet" id="sorter"></p>
+      <form class="add" id="keyform" hidden>
+        <input id="key" type="password" placeholder="Paste a Gemini API key for smarter sorting" autocomplete="off" aria-label="Gemini API key" />
+        <button class="link" type="submit">Save key</button>
+      </form>
+
+      <h2>Your data</h2>
+      <p class="quiet">Dibs never stores what you type. It keeps only these tallies, on this computer.</p>
+      <p><button class="link" id="clear" type="button">Clear my tallies</button></p>
+    </main>
+    <script src="brain.js"></script>
+    <script src="page.js"></script>
+    <script src="dashboard.js"></script>
+  </body>
+</html>

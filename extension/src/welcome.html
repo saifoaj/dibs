@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>What do you want dibs on? · Dibs</title>
+    <link rel="stylesheet" href="page.css" />
+  </head>
+  <body>
+    <main class="page">
+      <h1>What do you want dibs on?</h1>
+      <p>Tick the thinking you want to keep for yourself.</p>
+      <p class="quiet">Dibs stops you for a second before you give any of it to an AI. Everything else goes straight through.</p>
+
+      <form id="setup">
+        <ul class="keep pick" id="choices" aria-label="Things you could call dibs on"></ul>
+
+        <h2>Something of your own</h2>
+        <label class="line"><span class="quiet">I also call dibs on</span><input type="text" name="custom" maxlength="60" autocomplete="off" aria-label="Something else you call dibs on" /></label>
+        <label class="line"><span class="quiet">and</span><input type="text" name="custom" maxlength="60" autocomplete="off" aria-label="Another thing you call dibs on" /></label>
+
+        <div class="add">
+          <button class="solid" type="submit">Call dibs on these</button>
+          <p class="quiet" id="count" role="status"></p>
+        </div>
+      </form>
+
+      <div id="done" hidden>
+        <h2>Dibs called</h2>
+        <p>Open ChatGPT, Claude or Gemini and ask as you normally would.</p>
+        <p class="quiet">Chores go straight through. When you’re about to give away something you called dibs on, Dibs stops you first.</p>
+        <p><a class="link" href="dashboard.html">See my dibs and tallies</a></p>
+      </div>
+    </main>
+    <script src="brain.js"></script>
+    <script src="page.js"></script>
+    <script src="welcome.js"></script>
+  </body>
+</html>
